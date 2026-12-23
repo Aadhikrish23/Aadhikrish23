@@ -1,6 +1,6 @@
 <p><img src="assets/hero.svg" width="100%" alt="Hey, I'm Aadhi. I build the apps I want to use myself, then teach them to work together."></p>
 
-I'm from Chennai. Most of what you'll find here started the same way: I wanted an app for my own games, anime, books or workouts, so I built one.
+Most of what you'll find here started the same way: I wanted an app for my own games, anime, books or workouts, so I built one.
 
 ## Hina, the one that ties it all together
 
