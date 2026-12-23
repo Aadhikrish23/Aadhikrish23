@@ -1,146 +1,57 @@
-<h1 align="center">Hi 👋, I'm Aadhi Narayanan</h1>
+# Hi, I'm Aadhi Narayanan
 
-<p align="center">
-Full-Stack Developer • AI Builder • React & Node.js Engineer
-</p>
+**AI Solution Engineer | Full-Stack Developer** in Chennai, India
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI+Builder;React+%E2%80%A2+Node.js+Engineer;Building+Scalable+Products&center=true&width=500&height=50">
-</p>
+I build AI-powered products and business applications with React, Node.js, TypeScript and Python. Most recently I built the lettings and tenancy modules, an AI email feature and the customer portal for a property CRM that is now live with a UK estate agency.
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Aadhikrish23&label=Profile%20views&color=0e75b6&style=flat"/>
-</p>
+**I'm open to AI engineer and full-stack roles.**
 
----
+[Portfolio](https://aadhikrish.online) · [LinkedIn](https://www.linkedin.com/in/aadhi-krish) · [Email](mailto:aadhikrish2307@gmail.com)
 
-# 🚀 About Me
+## Projects
 
-Full-stack developer passionate about building **AI-powered platforms, developer tools, and scalable web applications**.
+### [RoninArc](https://github.com/Aadhikrish23/RoninArc): game library with an AI assistant
 
-I enjoy designing systems that combine:
+An offline-first Windows app with cloud sync and an Android companion, in beta with invited testers.
 
-• Clean user interfaces
-• Efficient backend architecture
-• Intelligent automation
+- The assistant uses custom tool calling: the model plans actions as JSON, and the app validates them before running any of 19 tools.
+- Imports Steam and Epic libraries, launches games and tracks play time.
 
----
+`React` `TypeScript` `Node.js` `PostgreSQL` `Electron` `React Native`
 
-# 💻 Tech Stack
+**[Download for Windows or Android](https://github.com/Aadhikrish23/RoninArc/releases/latest)**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,express,tailwind,postgres,mongodb,git,github,vscode,postman" />
-</p>
+### [Sensei](https://github.com/Aadhikrish23/Sensei): AI interview and learning platform
 
----
+- Runs mock interviews tailored to a resume and job description, with AI scoring and PDF reports.
+- An adaptive engine tracks confidence per skill, picks the next question and difficulty, and decides when to end.
 
-# 📦 Featured Projects
+`React` `TypeScript` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `OpenAI API`
 
-## 🧠 Sensei — AI Interview Training Platform
+### [Kaizen](https://github.com/Aadhikrish23/Kaizen): AI-assisted health tracker (pre-launch)
 
-AI-powered platform for practicing technical interviews with **adaptive questioning, resume analysis, and performance insights**.
+- One dashboard for meals, water, weight, sleep and workouts, plus an equipment-aware workout planner.
+- AI features have non-AI fallbacks, so the app keeps working when the AI service is down.
 
-### Key Features
+`React` `TypeScript` `Node.js` `FastAPI` `MongoDB` `Docker`
 
-• AI-generated interview sessions
-• Resume & job description analysis
-• Adaptive question engine
-• AI answer evaluation & scoring
-• Interview performance analytics
-• Downloadable PDF reports
+### [Portfolio and CMS](https://github.com/Aadhikrish23/Aadhikrish-Portfolio)
 
-### Tech
+My portfolio site, with an admin panel for managing projects, blog posts and skills.
 
-React • TypeScript • Node.js • FastAPI • PostgreSQL • MongoDB • OpenAI
+`React` `TypeScript` `Node.js` `Express` `MongoDB`
 
-🔗 Live
-https://www.sensei-ai.site/
+## Skills
 
-🔗 Repository
-https://github.com/Aadhikrish23/Sensei
+| | |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python |
+| **AI** | LLM integration (OpenAI API, NVIDIA NIM), prompt engineering, structured output, tool calling |
+| **Frontend and apps** | React, Tailwind CSS, Electron, React Native (Expo) |
+| **Backend** | Node.js, Express, FastAPI, REST APIs, Prisma |
+| **Databases** | PostgreSQL, MongoDB |
+| **Tools** | Git, GitHub Actions, Docker, Playwright |
 
----
+## Contributions
 
-## 🎮 RoninArc — Game Launcher
-
-Cross-platform **desktop game launcher** that allows users to manage their game library and launch installed PC games directly.
-
-### Key Features
-
-• Game library management
-• RAWG API integration
-• Game status tracking
-• Desktop launcher using Electron
-• Windows installer distribution
-
-### Tech
-
-React • TypeScript • Node.js • MongoDB • Electron
-
-🔗 Repository
-https://github.com/Aadhikrish23/RoninArc
-
----
-### 🌐 Personal Portfolio + CMS
-
-A full-stack **portfolio + content management system** where I can manage blogs, projects, and skills dynamically.
-
-**Key Highlights**
-- Custom admin dashboard (JWT auth)
-- Blog, Project & Skill management
-- Cloudinary image uploads
-- Fully responsive UI
-- REST API with scalable backend
-
-**Tech Stack**  
-React • TypeScript • Node.js • Express • MongoDB • Tailwind • Cloudinary  
-
-🔗 Live
-    https://aadhikrish.online
-
-🔗 Repo: 
-    https://github.com/Aadhikrish23/Aadhikrish-Portfolio  
-
----
-
-
-
-
----
-
-# 📈 Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aadhikrish23&theme=tokyo-night"/>
-</p>
-
----
-
-# 🌐 Connect
-
-<p align="center">
-
-<a href="https://aadhikrish.online">
-<img src="https://skillicons.dev/icons?i=htmx" />
-</a>
-
-<a href="https://www.linkedin.com/in/aadhi-krish">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:aadhikrish2307@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/Aadhikrish23/Aadhikrish23/main/github-contribution-grid-snake.svg">
----
-
-<p align="center">
-✨ Always building. Always learning.
-</p>
+![Snake animation moving across my GitHub contribution graph](https://raw.githubusercontent.com/Aadhikrish23/Aadhikrish23/main/github-contribution-grid-snake.svg)
